@@ -1,0 +1,4 @@
+{
+  "yesterdayValidReservations": 0,
+  "attempts": [{"time":"08:30","dataAvailable":true,"todayValidReservations":100,"subtotal":100,"total":100}]
+}

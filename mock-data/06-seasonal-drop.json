@@ -1,0 +1,5 @@
+{
+  "yesterdayValidReservations": 1000,
+  "seasonalNote": "여름 성수기 후보",
+  "attempts": [{"time":"08:30","dataAvailable":true,"todayValidReservations":600,"subtotal":600,"total":600}]
+}

@@ -1,0 +1,8 @@
+{
+  "yesterdayValidReservations": 1000,
+  "attempts": [
+    {"time":"08:30","dataAvailable":false},
+    {"time":"08:40","dataAvailable":false},
+    {"time":"08:50","dataAvailable":false}
+  ]
+}
